@@ -1,0 +1,1 @@
+Our project aims to grant users access to songs' lyrics and tabs through this simple tool that we created.
